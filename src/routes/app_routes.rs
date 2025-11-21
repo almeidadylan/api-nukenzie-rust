@@ -1,8 +1,10 @@
 use axum::{routing::{get, post, put, delete}, Router};
+use crate::controllers::users as controller;
 
 pub fn app_router () -> Router {
     Router::new()
-        .route("/", get( "Hello, World!"))
+        .route("/", get( controller::list_all_users_controller))
+        .route("/hello", get( "Hello, World!"))
 }
 
 /*

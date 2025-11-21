@@ -1,4 +1,6 @@
 mod routes;
+mod controllers;
+
 use std::net::SocketAddr;
 
 use routes::app_routes::app_router;
